@@ -38,4 +38,4 @@ Libraries:
 
 ## 👨‍💻 Author
 
-Your Name
+Mohammed Waqar Ahmed
